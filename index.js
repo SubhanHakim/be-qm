@@ -10,7 +10,10 @@ const authRoutes = require("./src/routes/authRoutes");
 
 const app = express();
 
-app.use(cors());
+const corsOptions = {
+  origin: "https://qm.nexoracore.cloud",
+};
+app.use(cors(corsOptions));
 app.use(express.json());
 
 // Route Sementara
