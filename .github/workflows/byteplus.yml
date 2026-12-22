@@ -23,4 +23,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ${{ secrets.BYTEPLUS_CR_REGISTRY }}/subhan-space/qm-be:${{ github.sha }}
+          tags: ${{ secrets.CR_REGISTRY }}/subhan-space/qm-be:${{ github.sha }}
